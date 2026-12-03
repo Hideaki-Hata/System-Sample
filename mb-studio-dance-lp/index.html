@@ -169,8 +169,9 @@ p{margin:0 0 1em}
 .ac-grid{display:grid;gap:30px;align-items:start}
 .ac-name{font-family:var(--serif);font-size:19px;font-weight:600;margin:10px 0 12px}
 .ac-info{font-size:13.5px;color:var(--ink-sub);line-height:2;margin-bottom:18px}
-.ac-photo{background:#e9e5df;padding:0 22px;max-width:260px}
-.ac-photo img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.ac-map{position:relative;width:100%;aspect-ratio:4/3;background:#e9e5df;border:1px solid #ddd6cc;overflow:hidden}
+.ac-map::before{content:"Googleマップ（地図）を読み込んでいます";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--ink-mute);text-align:center;padding:0 16px}
+.ac-map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .ac-cap{font-size:10.5px;color:var(--ink-mute);margin-top:6px}
 
 /* ---------- SECTION 10 体験申込み ---------- */
@@ -211,7 +212,6 @@ footer .copy{font-size:10.5px;color:var(--ink-mute);text-align:center;padding:0 
   .sp{display:none}
   .hero-band .wrap{font-size:11.5px}
   .hero-band em{font-size:17px}
-  .ac-photo{max-width:300px}
   .hero-text{padding-top:64px}
   .hero h1{margin-bottom:18px}
   .hero .sub{font-size:14px;margin-bottom:26px}
@@ -235,7 +235,8 @@ footer .copy{font-size:10.5px;color:var(--ink-mute);text-align:center;padding:0 
   .two-col{grid-template-columns:36% 1fr;gap:56px}
   .spec .row{grid-template-columns:190px 1fr;gap:20px}
   .st-grid{grid-template-columns:repeat(4,1fr);gap:18px}
-  .ac-grid{grid-template-columns:1.2fr 1fr;gap:56px}
+  .ac-grid{grid-template-columns:1fr 1.25fr;gap:56px;align-items:center}
+  .access .sec-title{white-space:nowrap}
   .final{padding:88px 0 92px}
 }
 </style>
@@ -443,8 +444,8 @@ footer .copy{font-size:10.5px;color:var(--ink-mute);text-align:center;padding:0 
       <a class="tlink tlink--brick js-map" href="#map">Googleマップで場所を見る <span class="ar" aria-hidden="true">↗</span></a>
     </div>
     <figure style="margin:0">
-      <div class="ac-photo"><img src="images/studio-exterior.jpg" alt="M&amp;B studio 半田本部の外観（愛知県半田市新生町）" width="328" height="436"></div>
-      <figcaption class="ac-cap">半田本部の外観｜M&amp;B studio 公式サイトより</figcaption>
+      <div class="ac-map"><iframe src="https://www.google.com/maps?q=%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%8D%8A%E7%94%B0%E5%B8%82%E6%96%B0%E7%94%9F%E7%94%BA2%E4%B8%81%E7%9B%AE41-1&amp;z=16&amp;output=embed" title="M&amp;B studio 半田本部の地図（Googleマップ）" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      <figcaption class="ac-cap">地図：Googleマップ（住所から表示）</figcaption>
     </figure>
   </div>
 </section>
